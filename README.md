@@ -17,6 +17,7 @@ The game repository names the exact file and SHA-256 it builds with in
 | --- | --- |
 | `godot.windows.template_release.x86_64.mono.exe` | Windows client and server |
 | `godot.linuxbsd.template_release.x86_64.mono` | Linux client and server |
+| `godot.linuxbsd.template_release.arm64.mono` | ARM64 Linux server |
 | `godot.macos.template_release.universal.mono.zip` | macOS client (Apple silicon and Intel), in the zip form Godot's exporter opens |
 
 ## Building a new set

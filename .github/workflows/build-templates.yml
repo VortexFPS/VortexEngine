@@ -37,7 +37,7 @@ on:
         description: "Which templates to build"
         type: choice
         default: "all"
-        options: ["all", "windows", "linux", "macos", "windows+linux"]
+        options: ["all", "windows", "linux", "linux-arm64", "macos", "windows+linux"]
       publish:
         description: "Publish as a release (leave off to just get an artifact)"
         type: boolean
@@ -95,6 +95,16 @@ jobs:
                   "template_bin": "bin/godot.linuxbsd.template_release.x86_64.mono",
                   "asset": "bin/godot.linuxbsd.template_release.x86_64.mono",
                   "extra_flags": "arch=x86_64",
+                  "assemblies_platform": "linuxbsd",
+              },
+              {
+                  "leg": "linux-arm64",
+                  "runs-on": "ubuntu-24.04-arm",
+                  "godot_platform": "linuxbsd",
+                  "editor_bin": "./bin/godot.linuxbsd.editor.arm64.mono",
+                  "template_bin": "bin/godot.linuxbsd.template_release.arm64.mono",
+                  "asset": "bin/godot.linuxbsd.template_release.arm64.mono",
+                  "extra_flags": "arch=arm64",
                   "assemblies_platform": "linuxbsd",
               },
               {
